@@ -15,10 +15,11 @@ function Footer() {
           <Link to="/assistant" className="hover:text-rose-800">BakeWise AI</Link>
         </nav>
 
-        <p>© 2027 Daisy Bakehouse</p>
+        <p>© Daisy Bakehouse</p>
       </div>
     </footer>
   )
 }
 
 export default Footer
+
